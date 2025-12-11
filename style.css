@@ -1,0 +1,30 @@
+.input-box, .input-mini, .input-file {
+    background: #243424;
+    border: 1px solid #3b583b;
+    padding: 8px;
+    border-radius: 6px;
+    width: 100%;
+    color: #d6ffd6;
+    position: relative;
+    z-index: 10 !important;
+    pointer-events: auto !important;
+}
+
+.input-mini {
+    width: 100px;
+}
+
+.map-box {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+    border: 1px solid #3b583b;
+    position: relative;
+    z-index: 1 !important;
+}
+
+.status-icon {
+    font-size: 20px;
+    width: 24px;
+    height: 24px;
+}

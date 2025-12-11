@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil Data</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+    <h1 class="text-3xl font-bold mb-4">Hasil JSON Data</h1>
+
+    <pre id="output" class="bg-white p-4 rounded shadow"></pre>
+
+    <script>
+        const data = localStorage.getItem("surveyData");
+        document.getElementById("output").innerText =
+            JSON.stringify(JSON.parse(data), null, 4);
+    </script>
+
+</body>
+</html>
